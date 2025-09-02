@@ -1,0 +1,64 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  position: relative;
+  z-index: 100;
+}
+
+/* Center logo */
+.navbar-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navbar-center img {
+  height: 80px;
+}
+
+/* Right icons */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-right svg {
+  font-size: 26px;     
+  cursor: pointer;
+  color: #444444;  
+}
+
+/* Mobile menu toggle (hamburger or close icon) */
+.mobile-toggle {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  z-index: 200;
+}
+
+/* Mobile dropdown menu */
+.mobile-menu {
+  background-color: #e6e6de;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 30px 24px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #2c3341;
+  z-index: 99;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #2c3341;
+}
+
+.mobile-menu a:hover {
+  text-decoration: underline;
+}
